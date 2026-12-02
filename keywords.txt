@@ -1,0 +1,33 @@
+# Syntax coloring for CaptivePortalSettings
+
+CaptivePortalSettings	KEYWORD1
+
+setAccessPoint	KEYWORD2
+setIdleTimeout	KEYWORD2
+setButton	KEYWORD2
+setPageTitle	KEYWORD2
+setLabels	KEYWORD2
+setCustomHead	KEYWORD2
+setCustomCss	KEYWORD2
+setVerbose	KEYWORD2
+onSave	KEYWORD2
+addHeading	KEYWORD2
+addText	KEYWORD2
+addPassword	KEYWORD2
+addNumber	KEYWORD2
+addCheckbox	KEYWORD2
+addSelect	KEYWORD2
+begin	KEYWORD2
+loop	KEYWORD2
+isSettingsMode	KEYWORD2
+rebootIntoSettingsMode	KEYWORD2
+rebootIntoNormalMode	KEYWORD2
+getString	KEYWORD2
+getInt	KEYWORD2
+getBool	KEYWORD2
+setValue	KEYWORD2
+resetToDefaults	KEYWORD2
+server	KEYWORD2
+apSsid	KEYWORD2
+portalUrl	KEYWORD2
+wifiQrString	KEYWORD2
